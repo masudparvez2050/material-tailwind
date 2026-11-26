@@ -6,12 +6,12 @@
   "repository": "https://github.com/creativetimofficial/material-tailwind",
   "license": "MIT",
   "scripts": {
-    "dev": "node init && next dev",
-    "build": "node init && next build && npm run sitemap",
+    "dev": "next dev",
+    "build": "next build && npm run sitemap",
     "sitemap": "next-sitemap",
-    "build:react": "node init && pnpm --filter ./packages/material-tailwind-react build",
-    "build:html": "node init && pnpm --filter ./packages/material-tailwind-html build",
-    "start": "node init && next start",
+    "build:react": "pnpm --filter ./packages/material-tailwind-react build",
+    "build:html": "pnpm --filter ./packages/material-tailwind-html build",
+    "start": "next start",
     "export": "next export",
     "lint": "next lint"
   },

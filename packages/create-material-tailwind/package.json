@@ -19,8 +19,8 @@
     "dist"
   ],
   "scripts": {
-    "dev": "node init && unbuild --stub",
-    "build": "node init && unbuild",
+    "dev": "unbuild --stub",
+    "build": "unbuild",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "npm run build"
   },

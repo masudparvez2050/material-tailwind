@@ -2,8 +2,8 @@
   "private": true,
   "sideEffects": false,
   "scripts": {
-    "build": "node init && remix build",
-    "dev": "node init && remix dev",
+    "build": "remix build",
+    "dev": "remix dev",
     "typecheck": "tsc"
   },
   "dependencies": {
